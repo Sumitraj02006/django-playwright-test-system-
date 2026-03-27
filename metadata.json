@@ -1,0 +1,5 @@
+{
+  "name": "Django Playwright Testing System",
+  "description": "A comprehensive guide and project structure for integrating Playwright with Django for automated browser testing, featuring performance comparisons and CI/CD setup.",
+  "requestFramePermissions": []
+}
